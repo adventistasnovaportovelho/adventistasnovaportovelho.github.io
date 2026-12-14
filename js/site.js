@@ -99,7 +99,7 @@
   const cartaoEvento = (ev) => { const d = lerData(ev.data); return `
     <div class="cartao evento${ev.arte ? " com-arte" : ""}">${ev.arte ? `<img class="arte" src="${esc(ev.arte)}" alt="Arte: ${esc(ev.titulo)}" loading="lazy">` : ""}<div class="data"><b>${d.getDate()}</b><span>${MES3[d.getMonth()]}</span></div>
     <div><span class="etiqueta">${esc(ev.depto)}</span><h3 style="margin:.4em 0 .2em">${txt(ev.titulo)}</h3>
-    ${ev.descricao ? `<p style="margin:0 0 .3em">${txt(ev.descricao)}</p>` : ""}<div class="dica">${[ev.ate ? `Até ${lerData(ev.ate).getDate()} de ${MESES[lerData(ev.ate).getMonth()]}` : "", ev.hora, ev.local].filter(Boolean).map(txt).join(" · ")}</div>
+    ${ev.descricao ? `<p style="margin:0 0 .3em">${txt(ev.descricao.split(/(?<=[.!?])\s/)[0])}</p>` : ""}<div class="dica">${[ev.ate ? `Até ${lerData(ev.ate).getDate()} de ${MESES[lerData(ev.ate).getMonth()]}` : "", ev.hora, ev.local].filter(Boolean).map(txt).join(" · ")}</div>
     ${ev.semanal ? "" : `<a class="link-compartilhar" href="eventos/${slugEvento(ev)}.html">Ver e compartilhar →</a>`}</div></div>`; };
 
   /* Próximas programações (início) */

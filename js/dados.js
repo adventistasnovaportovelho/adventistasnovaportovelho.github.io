@@ -52,12 +52,14 @@ const IGREJA = {
    Os cultos de toda semana já entram sozinhos (veja horarios acima).
    Opcionais: descricao (uma frase) e arte (imagem em imagens/). */
 const PROGRAMACOES = [
-  { data: "2026-12-20", hora: "19h30", titulo: "Cantata Natalina: Natal em Harmonia", depto: "Música", local: "Templo", arte: "imagens/cantata-natal-em-harmonia.jpg" },
+  { data: "2026-12-20", hora: "19h30", titulo: "Cantata Natalina: Natal em Harmonia", depto: "Música", local: "Templo", arte: "imagens/cantata-natal-em-harmonia.jpg",
+    descricao: "O Natal ganha vida quando a família se reúne para cantar. Nesta noite, as famílias da nossa igreja vão levantar suas vozes para celebrar o nascimento de Jesus, o maior presente que o mundo já recebeu. Venha viver essa noite com a gente. Você é nosso convidado especial!",
+    convite: "Oi! Quero te convidar para a nossa Cantata Natalina, Natal em Harmonia. As famílias da igreja vão cantar, e você é nosso convidado! Domingo, 20 de dezembro, às 19h30, na Igreja Adventista Nova Porto Velho (Rua Vespaziano Ramos, 2723). Te espero lá!" },
 
   /* Calendário 2027 da Associação (ANRA), versão de 11/12/2026: atividades do calendário
      unificado para as igrejas locais e alguns eventos regionais. Troque ou complete
      quando o calendário da igreja ficar pronto. "ate" = último dia, para eventos de vários dias. */
-  { data: "2027-01-05", hora: "", titulo: "VI Campori Sul-Americano de Desbravadores (edição Alfa), em Barretos, SP", depto: "Associação (ANRA)", local: "", ate: "2027-01-10" },
+  { data: "2027-01-05", hora: "", titulo: "VI Campori Sul-Americano de Desbravadores (edição Alfa), em Barretos, SP", depto: "Associação (ANRA)", local: "", regional: true, ate: "2027-01-10" },
   { data: "2027-01-16", hora: "Manhã", titulo: "Sábado de Mordomia", depto: "Associação (ANRA)", local: "" },
   { data: "2027-01-30", hora: "Manhã", titulo: "Dia “D” da Escola Sabatina e Pequenos Grupos", depto: "Associação (ANRA)", local: "" },
   { data: "2027-02-05", hora: "", titulo: "Retiros Espirituais", depto: "Associação (ANRA)", local: "", ate: "2027-02-10" },
@@ -76,7 +78,7 @@ const PROGRAMACOES = [
   { data: "2027-05-01", hora: "Manhã", titulo: "Sábado de Mordomia", depto: "Associação (ANRA)", local: "" },
   { data: "2027-05-02", hora: "", titulo: "Início das Classes Bíblicas (Primavera) e Crescendo em Cristo", depto: "Associação (ANRA)", local: "" },
   { data: "2027-05-15", hora: "", titulo: "Sábado da Criança e Dia Mundial do Aventureiro", depto: "Associação (ANRA)", local: "" },
-  { data: "2027-05-27", hora: "", titulo: "Aventuri ANRA", depto: "Associação (ANRA)", local: "", ate: "2027-05-30" },
+  { data: "2027-05-27", hora: "", titulo: "Aventuri ANRA", depto: "Associação (ANRA)", local: "", regional: true, ate: "2027-05-30" },
   { data: "2027-05-29", hora: "", titulo: "Igreja Acolhedora", depto: "Associação (ANRA)", local: "" },
   { data: "2027-06-05", hora: "", titulo: "Sábado Missionário da Mulher Adventista", depto: "Associação (ANRA)", local: "" },
   { data: "2027-06-11", hora: "", titulo: "Fim de Semana da Família", depto: "Associação (ANRA)", local: "", ate: "2027-06-13" },
@@ -89,8 +91,8 @@ const PROGRAMACOES = [
   { data: "2027-08-21", hora: "", titulo: "Projeto “Quebrando o Silêncio”", depto: "Associação (ANRA)", local: "" },
   { data: "2027-09-04", hora: "Manhã", titulo: "Sábado de Mordomia", depto: "Associação (ANRA)", local: "" },
   { data: "2027-09-11", hora: "", titulo: "Impacto Esperança", depto: "Associação (ANRA)", local: "" },
-  { data: "2027-09-11", hora: "", titulo: "Mega Batismo “Jesus faz tudo novo” (Porto Velho, 1ª Região)", depto: "Associação (ANRA)", local: "" },
-  { data: "2027-09-12", hora: "", titulo: "Corrida “Jesus faz tudo novo” (1ª Região)", depto: "Associação (ANRA)", local: "" },
+  { data: "2027-09-11", hora: "", titulo: "Mega Batismo “Jesus faz tudo novo” (Porto Velho, 1ª Região)", depto: "Associação (ANRA)", local: "", regional: true },
+  { data: "2027-09-12", hora: "", titulo: "Corrida “Jesus faz tudo novo” (1ª Região)", depto: "Associação (ANRA)", local: "", regional: true },
   { data: "2027-09-18", hora: "", titulo: "Dia Mundial do Desbravador e Dia do Adolescente", depto: "Associação (ANRA)", local: "" },
   { data: "2027-09-18", hora: "", titulo: "Semana da Esperança", depto: "Associação (ANRA)", local: "", ate: "2027-09-25" },
   { data: "2027-09-25", hora: "", titulo: "Mega Batismo: Super Missionários e Agente de Salvação", depto: "Associação (ANRA)", local: "" },
@@ -98,7 +100,7 @@ const PROGRAMACOES = [
   { data: "2027-10-09", hora: "Manhã", titulo: "Aniversário da Escola Sabatina e Festival de PGs", depto: "Associação (ANRA)", local: "" },
   { data: "2027-10-16", hora: "Manhã", titulo: "Sábado de Mordomia", depto: "Associação (ANRA)", local: "" },
   { data: "2027-10-23", hora: "", titulo: "Sábado da Criação", depto: "Associação (ANRA)", local: "" },
-  { data: "2027-10-29", hora: "", titulo: "ACAMP JA Maranata", depto: "Associação (ANRA)", local: "", ate: "2027-11-02" },
+  { data: "2027-10-29", hora: "", titulo: "ACAMP JA Maranata", depto: "Associação (ANRA)", local: "", regional: true, ate: "2027-11-02" },
   { data: "2027-11-06", hora: "", titulo: "Dia do Espírito de Profecia", depto: "Associação (ANRA)", local: "" },
   { data: "2027-11-20", hora: "Manhã", titulo: "Sábado de Mordomia", depto: "Associação (ANRA)", local: "" },
   { data: "2027-12-04", hora: "", titulo: "Programa “Mutirão de Natal”", depto: "Associação (ANRA)", local: "" },

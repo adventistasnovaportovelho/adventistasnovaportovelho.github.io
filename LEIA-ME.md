@@ -27,3 +27,4 @@ O site não usa WhatsApp.
 - Sempre que mudar PROGRAMACOES em js/dados.js, rode: `node ferramentas/gerar-eventos.js`
 - Isso recria a pasta eventos/ com uma página por evento, com a arte que aparece na prévia do link.
 - `siteUrl` em js/dados.js precisa ter o endereço do site no ar (https://adventistasnovaportovelho.github.io), senão a imagem não aparece no WhatsApp.
+- Cada evento pode ter `descricao` (texto da página; a primeira frase aparece no cartão) e `convite` (mensagem pronta que vai junto ao compartilhar). Sem `convite`, sai um convite simples com nome, dia e hora. Use `regional: true` para eventos fora da igreja.

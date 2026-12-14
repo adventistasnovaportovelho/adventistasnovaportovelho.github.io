@@ -27,7 +27,10 @@ for (const ev of PROGRAMACOES) {
   const imagem = ev.arte || "imagens/og-padrao.jpg";
   const resumo = ev.descricao || `${quando}. ${IGREJA.nome}.`;
   const anra = ev.depto === "Associação (ANRA)";
-  const textoZap = `*${ev.titulo}*\n${quando}${onde ? "\n" + onde : ""}\n${IGREJA.nome}`;
+  // Convite pronto que vai junto com o link. Use o campo "convite" do evento; sem ele, sai um convite simples.
+  const horaConvite = !ev.hora ? "" : /^\d/.test(ev.hora) ? `, às ${ev.hora}` : `, ${ev.hora === "Manhã" ? "pela manhã" : ev.hora.toLowerCase()}`;
+  const diaConvite = dataLonga(ev.data).replace(/ de \d{4}$/, "") + (ev.ate ? ` até ${ler(ev.ate).getDate()} de ${MESES[ler(ev.ate).getMonth()]}` : "");
+  const textoZap = ev.convite || (ev.regional ? `Oi! Quero te convidar para ${ev.titulo}. ${diaConvite}${horaConvite}. Vamos juntos?` : `Oi! Quero te convidar para ${ev.titulo}, na Igreja Adventista Nova Porto Velho. ${diaConvite}${horaConvite}. Te espero lá!`);
   const html = `<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -62,6 +65,8 @@ ${IGREJA.siteUrl ? `<meta property="og:url" content="${esc(absoluto("eventos/" +
     ${ev.descricao ? `<p class="intro">${esc(ev.descricao)}</p>` : ""}
     ${anra ? `<p class="dica">Esta data vem do calendário 2027 da Associação (ANRA), feito para todas as igrejas da região.</p>` : ""}
     <h2 style="font-size:1.3rem;margin-top:32px">Convide alguém</h2>
+    <p class="dica" style="margin:.2em 0 12px">A mensagem abaixo vai junto com o link:</p>
+    <blockquote class="convite-texto">${esc(textoZap)}</blockquote>
     <div class="compartilhar" data-compartilhar data-texto="${esc(textoZap)}" data-imagem="${esc(imagem)}"></div>
   </div>
 </section>
