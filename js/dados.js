@@ -52,7 +52,7 @@ const IGREJA = {
    Os cultos de toda semana já entram sozinhos (veja horarios acima).
    Opcionais: descricao (uma frase) e arte (imagem em imagens/). */
 const PROGRAMACOES = [
-  { data: "2026-12-20", hora: "19h30", titulo: "Cantata Natalina: Natal em Harmonia", depto: "Música", local: "Templo" },
+  { data: "2026-12-20", hora: "19h30", titulo: "Cantata Natalina: Natal em Harmonia", depto: "Música", local: "Templo", arte: "imagens/cantata-natal-em-harmonia.jpg" },
 
   /* Calendário 2027 da Associação (ANRA), versão de 11/12/2026: atividades do calendário
      unificado para as igrejas locais e alguns eventos regionais. Troque ou complete
