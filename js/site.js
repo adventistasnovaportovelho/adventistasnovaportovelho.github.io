@@ -279,18 +279,20 @@
     const texto = box.dataset.texto || document.title;
     const msg = texto + "\n\n" + url;
     const img = box.dataset.imagem;
-    box.innerHTML = `<a class="botao dourado" href="https://wa.me/?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener">Enviar no WhatsApp</a>
-      <button type="button" class="botao contorno-azul" data-com-imagem hidden>Compartilhar com a imagem</button>
-      <button type="button" class="botao contorno-azul" data-copiar>Copiar link</button>`;
-    const btImg = $("[data-com-imagem]", box);
+    box.innerHTML = `<button type="button" class="botao dourado" data-partilhar>Compartilhar</button>
+      <button type="button" class="link-copiar" data-copiar>Copiar link</button>`;
+    let arq = null;
     if (img && navigator.canShare) {
       fetch(img).then(r => r.blob()).then(b => {
-        const arq = new File([b], img.split("/").pop(), { type: b.type || "image/jpeg" });
-        if (!navigator.canShare({ files: [arq] })) return;
-        btImg.hidden = false;
-        btImg.addEventListener("click", () => navigator.share({ files: [arq], text: msg }).catch(() => {}));
+        const f = new File([b], img.split("/").pop(), { type: b.type || "image/jpeg" });
+        if (navigator.canShare({ files: [f] })) arq = f;
       }).catch(() => {});
     }
+    $("[data-partilhar]", box).addEventListener("click", () => {
+      if (arq) return navigator.share({ files: [arq], text: msg }).catch(() => {});
+      if (navigator.share) return navigator.share({ text: texto, url }).catch(() => {});
+      location.href = "https://wa.me/?text=" + encodeURIComponent(msg);
+    });
     $("[data-copiar]", box).addEventListener("click", () => {
       (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(() => aviso("Link copiado.")).catch(() => aviso("Copie o link na barra do navegador."));
     });
