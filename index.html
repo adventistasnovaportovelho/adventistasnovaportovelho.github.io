@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adventistas Nova Porto Velho</title>
+<meta name="description" content="Igreja Adventista do Sétimo Dia no bairro Nova Porto Velho, em Porto Velho (RO). Horários, programações, boletim e pedidos de oração.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body data-pagina="inicio">
+<header class="topo" id="topo"></header>
+<main>
+<section class="hero" data-foto>
+  <span class="aviso-foto">Espaço para a foto da fachada</span>
+  <div class="container">
+    <div class="sobretitulo" style="color:var(--dourado)">Bem-vindo à sua casa</div>
+    <h1>Adventistas Nova Porto Velho</h1>
+    <p data-campo="boasVindas"></p>
+    <div class="botoes"><a class="botao dourado" data-mapa target="_blank" rel="noopener">Como chegar</a><a class="botao contorno" href="programacoes.html">Ver programações</a></div>
+  </div>
+</section>
+
+<section class="container horarios">
+  <div class="grade g4" id="lista-horarios"></div>
+</section>
+
+<section class="secao" id="caminhos">
+  <div class="container">
+    <div class="sobretitulo">Estamos aqui por você</div>
+    <h2>Qual é o seu próximo passo?</h2>
+    <p class="intro">Escolha um caminho. A igreja recebe seu pedido com carinho.</p>
+    <div class="grade caminhos-grade" style="margin-top:28px">
+      <a class="caminho" href="oracao.html"><div class="icone"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-9.3-9A5 5 0 0 1 12 6a5 5 0 0 1 9.3 6c-2.3 4.6-9.3 9-9.3 9Z"/></svg></div><strong>Preciso de oração</strong><span>Conte seu pedido. Vamos orar por você.</span><em>Fazer pedido →</em></a>
+      <a class="caminho" href="oracao.html#estudo"><div class="icone"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2Z"/><path d="M22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8Z"/></svg></div><strong>Quero estudar a Bíblia</strong><span>Em casa, na igreja ou on-line, no seu ritmo.</span><em>Quero começar →</em></a>
+      <a class="caminho" data-mapa target="_blank" rel="noopener"><div class="icone"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v5M9.5 4.5h5"/><path d="M5 21V11l7-4 7 4v10"/><path d="M10 21v-5h4v5"/></svg></div><strong>Quero visitar a igreja</strong><span>Veja onde ficamos e venha nos conhecer.</span><em>Como chegar →</em></a>
+      <a class="caminho" href="oracao.html#batismo"><div class="icone"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5S6 9 6 13.5a6 6 0 0 0 12 0C18 9 12 2.5 12 2.5Z"/></svg></div><strong>Quero ser batizado</strong><span>Converse com a igreja sobre o batismo.</span><em>Quero saber mais →</em></a>
+      <a class="caminho" href="oracao.html#pg"><div class="icone"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20a6 6 0 0 1 12 0"/><path d="M14.5 20a4.5 4.5 0 0 1 7-3.7"/></svg></div><strong>Quero um pequeno grupo</strong><span>Estudo da Bíblia e amizade perto de casa.</span><em>Quero participar →</em></a>
+    </div>
+    <p class="dica" style="margin-top:16px"><a href="#perguntas">Quem recebe meu pedido?</a></p>
+  </div>
+</section>
+
+<section class="secao branca">
+  <div class="container">
+    <div style="display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:12px;margin-bottom:24px">
+      <div><div class="sobretitulo">Agenda</div><h2 style="margin:0">Próximas programações</h2></div>
+      <a class="botao contorno-azul" href="programacoes.html">Ver calendário completo</a>
+    </div>
+    <div class="grade g3" id="proximas"></div>
+  </div>
+</section>
+
+<section class="secao" id="youtube">
+  <div class="container recurso">
+    <div>
+      <div class="sobretitulo">No YouTube</div>
+      <h2>Assista aos cultos de onde estiver</h2>
+      <p class="intro">Os vídeos mais recentes do canal da igreja aparecem aqui. Quando tiver transmissão, é só tocar em Ao vivo.</p>
+      <div class="botoes"><a class="botao dourado" data-youtube-aovivo target="_blank" rel="noopener">Ao vivo</a><a class="botao contorno-azul" data-youtube-canal target="_blank" rel="noopener">Ver o canal</a></div>
+    </div>
+    <div class="video" data-youtube></div>
+  </div>
+</section>
+
+<section class="secao branca" id="como-chegar">
+  <div class="container recurso">
+    <div>
+      <div class="sobretitulo">Como chegar</div>
+      <h2>Venha nos visitar</h2>
+      <p class="intro" data-endereco></p>
+    </div>
+    <div data-mapa-embutido></div>
+  </div>
+</section>
+
+<section class="secao azul">
+  <div class="container recurso">
+    <div>
+      <div class="sobretitulo">Nova Informa</div>
+      <h2>O boletim da semana, no seu celular</h2>
+      <p class="intro">Avisos dos departamentos e programações, tudo num lugar só.</p>
+      <div class="botoes"><a class="botao dourado" href="boletim.html">Ler o boletim</a></div>
+    </div>
+    <div style="text-align:center"><img src="imagens/logo-vertical-branco.png" alt="Igreja Adventista do Sétimo Dia, Nova Porto Velho" style="width:220px;max-width:70%;opacity:.9"></div>
+  </div>
+</section>
+
+<section class="secao" id="perguntas">
+  <div class="container perguntas">
+    <div>
+      <div class="sobretitulo">Perguntas frequentes</div>
+      <h2>O que talvez você esteja se perguntando</h2>
+      <p class="intro">Toque no cartão para ver a resposta. Use as setas para ver outras perguntas.</p>
+      <div class="controles"><button id="pergunta-anterior" aria-label="Pergunta anterior">←</button><span class="contador" id="contador">01 / 08</span><button id="pergunta-seguinte" aria-label="Próxima pergunta">→</button></div>
+    </div>
+    <button class="carta" id="carta" type="button" aria-label="Virar cartão">
+      <div class="carta-dentro">
+        <div class="lado frente"><small>Pergunta</small><h3 id="carta-pergunta"></h3><span class="dica" style="color:#C9D3E3">Toque para ver a resposta</span></div>
+        <div class="lado verso"><p id="carta-resposta" style="font-size:1.1rem"></p><small>Toque para voltar</small></div>
+      </div>
+    </button>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="container recurso">
+    <div>
+      <div class="sobretitulo">Nossa história</div>
+      <h2>Uma igreja feita de famílias</h2>
+      <p class="intro">Estamos reunindo a história da igreja no bairro Nova Porto Velho e as fotos antigas de cada momento.</p>
+      <a class="botao contorno-azul" href="quem-somos.html">Conheça nossa história</a>
+    </div>
+    <div class="cartao-em-breve"><span class="em-breve">Em breve</span><h3 style="margin:.6em 0 .3em">Nossa história em fotos</h3><p style="margin:0">Tem fotos antigas da igreja? Mande para a comunicação: <span data-campo="emailComunicacao"></span></p></div>
+  </div>
+</section>
+
+<section class="secao branca">
+  <div class="container">
+    <div class="sobretitulo">Mais recursos para você</div>
+    <h2>A igreja no mundo</h2>
+    <div class="grade g4" style="margin-top:24px">
+      <a class="caminho" href="https://noticias.adventistas.org/pt/" target="_blank" rel="noopener"><strong>Notícias Adventistas</strong><span>O que acontece na igreja pelo Brasil e pelo mundo.</span><em>Abrir →</em></a>
+      <a class="caminho" href="https://www.novotempo.com/" target="_blank" rel="noopener"><strong>TV e Rádio Novo Tempo</strong><span>Programas, músicas e mensagens.</span><em>Abrir →</em></a>
+      <a class="caminho" href="https://mais.cpb.com.br/licao-adultos/" target="_blank" rel="noopener"><strong>Lição da Escola Sabatina</strong><span>O estudo da semana para acompanhar no sábado.</span><em>Abrir →</em></a>
+      <a class="caminho" href="https://feliz7play.com/pt" target="_blank" rel="noopener"><strong>Feliz7Play</strong><span>Séries, filmes e conteúdo para toda a família.</span><em>Abrir →</em></a>
+    </div>
+  </div>
+</section>
+
+<section class="secao azul">
+  <div class="container recurso">
+    <div><div class="sobretitulo">Seja voluntário</div><h2>Tem um dom? Tem lugar para você</h2>
+    <p class="intro">Música, recepção, comunicação, crianças, ação solidária. Conte o que você gosta de fazer.</p></div>
+    <div class="botoes"><a class="botao dourado" href="oracao.html#voluntario">Quero ajudar</a><a class="botao contorno" href="contato.html#voluntario">Saiba mais</a></div>
+  </div>
+</section>
+</main>
+<footer class="rodape" id="rodape"></footer>
+<script src="js/dados.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

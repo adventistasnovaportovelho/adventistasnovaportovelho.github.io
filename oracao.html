@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedido de oração e visita | Adventistas Nova Porto Velho</title>
+<meta name="description" content="Envie seu pedido de oração ou peça uma visita da Igreja Adventista Nova Porto Velho.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body data-pagina="oracao">
+<header class="topo" id="topo"></header>
+<main>
+<section class="topo-pagina">
+  <div class="container"><div class="sobretitulo" style="color:var(--dourado)">Estamos com você</div><h1>Pedido de oração e visita</h1>
+  <p>Conte o que está no seu coração. Seu pedido é tratado com respeito e sigilo.</p></div>
+</section>
+<section class="secao">
+  <div class="container grade g2" style="gap:48px;align-items:start">
+    <div>
+      <h2>Como oramos por você</h2>
+      <ol class="passos">
+        <li><span>Você envia seu pedido por este formulário. Só o pedido é obrigatório.</span></li>
+        <li><span>A equipe de oração da igreja recebe seu pedido e ora por você.</span></li>
+        <li><span>Se você marcar visita, estudo da Bíblia, batismo ou pequeno grupo, alguém da igreja entra em contato para combinar.</span></li>
+      </ol>
+      <blockquote class="citacao">“Lançando sobre ele toda a vossa ansiedade, porque ele tem cuidado de vós.”<cite>1 Pedro 5:7</cite></blockquote>
+    </div>
+    <div class="cartao">
+      <form class="formulario" id="form-oracao" novalidate>
+        <div class="campo"><label for="nome">Seu nome <span class="dica">(opcional)</span></label><input type="text" id="nome" name="nome" autocomplete="name"></div>
+        <div class="campo"><label for="telefone">Telefone <span class="dica">(opcional)</span></label><input type="tel" id="telefone" name="telefone" autocomplete="tel"></div>
+        <div class="campo"><label for="bairro">Bairro <span class="dica">(opcional)</span></label><input type="text" id="bairro" name="bairro"></div>
+        <div class="campo"><label for="pedido">Seu pedido de oração ou mensagem</label><textarea id="pedido" name="pedido" required></textarea></div>
+        <div class="campo">
+          <label class="opcao"><input type="checkbox" name="visita" id="op-visita"> Gostaria de receber uma visita</label>
+          <label class="opcao"><input type="checkbox" name="estudo" id="op-estudo"> Quero estudar a Bíblia</label>
+          <label class="opcao"><input type="checkbox" name="batismo" id="op-batismo"> Quero ser batizado</label>
+          <label class="opcao"><input type="checkbox" name="pg" id="op-pg"> Quero participar de um pequeno grupo</label>
+          <label class="opcao"><input type="checkbox" name="voluntario" id="op-voluntario"> Quero ser voluntário</label>
+        </div>
+        <button class="botao azul" type="submit" style="width:100%">Enviar pedido</button>
+        <p class="dica" style="margin-top:12px">Seus dados são usados só para orar por você e, se você pedir, entrar em contato.</p>
+      </form>
+      <div class="obrigado" id="obrigado">
+        <h2>Recebemos seu pedido</h2>
+        <p>Vamos orar por você. Se você pediu contato, alguém da igreja vai te procurar.</p>
+        <a class="botao contorno-azul" href="index.html">Voltar ao início</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="rodape" id="rodape"></footer>
+<script src="js/dados.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

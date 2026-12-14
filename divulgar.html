@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Divulgação para departamentos | Adventistas Nova Porto Velho</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Página interna para os departamentos enviarem programações à comunicação.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body data-pagina="divulgar">
+<header class="topo" id="topo"></header>
+<main>
+<section class="topo-pagina">
+  <div class="container"><div class="sobretitulo" style="color:var(--dourado)">Uso interno</div><h1>Divulgação dos departamentos</h1>
+  <p>Página para os diretores de departamento enviarem programações à comunicação. Ela não aparece no menu do site.</p></div>
+</section>
+<section class="secao">
+  <div class="container grade g2" style="gap:48px;align-items:start">
+    <div>
+      <h2>Como funciona</h2>
+      <ol class="passos">
+        <li><span>Envie o pedido com antecedência.</span></li>
+        <li><span>A comunicação revisa e decide onde divulgar: site, boletim ou Instagram.</span></li>
+        <li><span>Se faltar alguma informação, a comunicação entra em contato com você.</span></li>
+      </ol>
+    </div>
+    <div class="cartao">
+      <form class="formulario" id="form-divulgar" novalidate>
+        <div class="campo"><label for="responsavel">Seu nome</label><input type="text" id="responsavel" name="responsavel" required></div>
+        <div class="campo"><label for="departamento">Departamento</label>
+          <select id="departamento" name="departamento" required>
+            <option value="">Escolha</option>
+            <option>Cultos</option>
+            <option>Jovens</option>
+            <option>Desbravadores</option>
+            <option>Aventureiros</option>
+            <option>Música</option>
+            <option>Ação Solidária</option>
+            <option>Escola Sabatina</option>
+            <option>Ministério da Mulher</option>
+            <option>Crianças</option>
+            <option>Outro</option>
+          </select></div>
+        <div class="campo"><label for="evento">Nome da programação</label><input type="text" id="evento" name="evento" required></div>
+        <div class="grade g2" style="gap:12px">
+          <div class="campo"><label for="data">Data</label><input type="text" id="data" name="data" placeholder="dd/mm/aaaa" required></div>
+          <div class="campo"><label for="hora">Horário</label><input type="text" id="hora" name="hora" placeholder="hh:mm" required></div>
+        </div>
+        <div class="campo"><label for="local">Local</label><input type="text" id="local" name="local"></div>
+        <div class="campo"><label for="descricao">Descrição</label><textarea id="descricao" name="descricao"></textarea></div>
+        <div class="campo"><label for="arte">Link da arte <span class="dica">(opcional, por exemplo do Google Drive)</span></label><input type="text" id="arte" name="arte"></div>
+        <button class="botao azul" type="submit" style="width:100%">Enviar para a comunicação</button>
+      </form>
+      <div class="obrigado" id="obrigado-divulgar">
+        <h2>Recebido</h2>
+        <p>A comunicação vai revisar e avisar quando a programação for divulgada.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="rodape" id="rodape"></footer>
+<script src="js/dados.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contato | Adventistas Nova Porto Velho</title>
+<meta name="description" content="Endereço, contatos, imprensa e voluntariado da Igreja Adventista Nova Porto Velho.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body data-pagina="contato">
+<header class="topo" id="topo"></header>
+<main>
+<section class="topo-pagina">
+  <div class="container"><div class="sobretitulo" style="color:var(--dourado)">Fale com a gente</div><h1>Contato</h1>
+  <p>Endereço, canais da igreja, imprensa e voluntariado.</p></div>
+</section>
+<section class="secao">
+  <div class="container grade g2" style="gap:40px;align-items:start">
+    <div>
+      <div class="cartao" style="margin-bottom:20px"><div class="rotulo">Endereço</div><p data-endereco style="margin:.4em 0 1em"></p><a class="botao dourado" data-mapa target="_blank" rel="noopener">Como chegar</a></div>
+      <div class="cartao">
+        <div class="rotulo">Canais da igreja</div>
+        <p style="margin:.4em 0 0">E-mail: <span data-campo="emailComunicacao"></span><br>Instagram: <span data-campo="instagram"></span></p>
+      </div>
+    </div>
+    <div data-mapa-embutido></div>
+  </div>
+</section>
+<section class="secao branca" id="imprensa">
+  <div class="container recurso">
+    <div><div class="sobretitulo">Imprensa</div><h2>Para jornalistas e veículos</h2>
+    <p class="intro">Pautas, entrevistas e informações sobre a igreja e seus projetos na comunidade. Fale com o departamento de Comunicação.</p></div>
+    <div class="cartao"><div class="rotulo">E-mail da comunicação</div><p class="grande" style="font-size:1.2rem" data-campo="emailComunicacao"></p></div>
+  </div>
+</section>
+<section class="secao azul" id="voluntario">
+  <div class="container recurso">
+    <div><div class="sobretitulo">Seja voluntário</div><h2>Coloque seus dons a serviço</h2>
+    <p class="intro">Música, recepção, comunicação, crianças, Desbravadores, ação solidária. Conte o que você gosta de fazer e a gente te mostra onde ajudar.</p></div>
+    <div class="botoes"><a class="botao dourado" href="oracao.html#voluntario">Quero ser voluntário</a></div>
+  </div>
+</section>
+</main>
+<footer class="rodape" id="rodape"></footer>
+<script src="js/dados.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
